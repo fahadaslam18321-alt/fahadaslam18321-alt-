@@ -185,6 +185,20 @@ An end-to-end Machine Learning data science pipeline that normalizes transaction
 
 ---
 
+### 9️⃣ GraphRAG Resume Analyzer & ATS Optimizer
+An AI-driven ATS resume analyzer and graph-based candidate intelligence platform utilizing Graph Retrieval-Augmented Generation.
+- 🌐 **Live Demo:** [resume-graph-flow.base44.app](https://resume-graph-flow.base44.app/)
+- 🔗 **Repository:** [GraphRAG-Resume-Analyzer](https://github.com/fahadaslam18321-alt/GraphRAG-Resume-Analyzer)
+
+**Key Highlights:**
+- **Knowledge Graph Engine:** Maps resume entities (skills, experience, projects) into semantic graph nodes for deep contextual matching.
+- **ATS & AI Assistant:** Features real-time job compatibility scoring, gap analysis, and natural-language QA via an AI chat panel (`chatWithResume`).
+- **Interactive Visualization:** Modern dark-mode UI with dynamic graph views (`GraphView`) built with React 19 and Tailwind CSS.
+
+📊 **Tech Stack:** React 19, TypeScript, Base44 (Deno), GraphRAG, Tailwind CSS, shadcn/ui
+
+---
+
 ## 📫 Let's Connect
 
 <div align="center">
